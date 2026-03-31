@@ -1,3 +1,5 @@
+Descriptions:
+
 A drug recommendation system is a data-driven solution that suggests appropriate medications for a specific medical condition based on factors such as effectiveness (ratings), side effects, drug class, and user reviews. It helps identify the most suitable drugs while considering safety and popularity.
 
 The dataset has contains these informations:
